@@ -1,0 +1,10 @@
+id,name,category,goal,current,deadline
+P1234567,Eco Bottle,Design,100000,1800,2025-10-15
+P2345678,Photo Zine,Art,50000,1900,2025-09-30
+P3456789,Cooking Class,Education,90000,0,2025-10-12
+P4567890,Indie Game,Software,200000,8100,2025-10-05
+P5678901,Jazz EP,Music,60000,2900,2025-10-08
+P6789012,Charity Run,Community,80000,1000,2025-10-20
+P7890123,Smart Garden,Hardware,300000,2500,2025-10-10
+P8901234,Health Kit,Health,70000,1600,2025-10-18
+P9012345,Old Project,Design,40000,600,2025-09-19
